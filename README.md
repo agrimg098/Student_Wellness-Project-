@@ -40,7 +40,10 @@ Academic pressure, irregular sleep schedules, and poor financial habits can affe
 
 ## 🛠️ Technology Stack
 
-*To be updated according to the technologies and libraries used in the implementation.*
+1. streamlit
+2. pandas
+3. plotly
+4. scikit-learn
 
 ## 🚀 Getting Started
 
